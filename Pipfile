@@ -5,7 +5,7 @@ name = "pypi"
 
 [packages]
 cloudinary = "==1.26.0"
-requests = "==2.26.0"
+requests = "==2.33.0"
 psd-tools = "==1.9.17"
 svgutils = "==0.3.4"
 temporary = "==3.0.0"
